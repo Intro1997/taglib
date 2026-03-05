@@ -1,3 +1,15 @@
+# Build for **ROOTLESS** Jailbreak iOS
+
+NOTE: Default cmake compile options in `install.sh` are used for iPhone iOS15.x:
+
+```bash
+	-DCMAKE_OSX_DEPLOYMENT_TARGET=15.0 \
+```
+
+Please mind whether these options about device and system info are applicable to your device.
+
+If you have checked your device and cmake compile options, you can run `install.sh` to generate dynamic library of taglib, the install folder is `release`.
+
 # TagLib
 
 [![Build Status](../../actions/workflows/build.yml/badge.svg)](../../actions)
